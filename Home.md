@@ -2,9 +2,9 @@ Welcome to the horse-racing wiki!
 
 # Horse Racing
 
-This is a special version of the horse racing derby game (better known as Kenturky Derby) where you can find in several fun fairs.
+This is a special version of the horse racing derby game (better known as Kentucky Derby) where you can find in several fun fairs.
 
-![Kenturky Derby](http://www.funfairridehire.com/tuckers_funfair_rides/kentucky-derby-game.jpg)
+![Kentucky Derby](http://www.funfairridehire.com/tuckers_funfair_rides/kentucky-derby-game.jpg)
 
 ### Game details
 
